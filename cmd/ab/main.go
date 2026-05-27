@@ -24,7 +24,7 @@ func main() {
 	)
 
 	if err := rootCmd.Execute(); err != nil {
-		log.Error("command failed", "error", err)
+		log.Error("failed command", "error", err)
 		os.Exit(1)
 	}
 }

@@ -25,7 +25,7 @@ func NewCommand() *cobra.Command {
 			}
 
 			log.Info(
-				"workspace configuration collected", "data", input,
+				"collected workspace configuration", "data", input,
 			)
 
 			data, err := json.MarshalIndent(input, "", "  ")
@@ -33,7 +33,7 @@ func NewCommand() *cobra.Command {
 				return err
 			}
 
-			log.Info("workspace summary")
+			log.Info("summarized data")
 
 			cmd.Println(string(data))
 
